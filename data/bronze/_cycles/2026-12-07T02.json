@@ -1,0 +1,30 @@
+{
+  "cycle_id": "2026-12-07T02",
+  "started_at": "2026-12-07T02:48:23+00:00",
+  "dry_run": false,
+  "panel_before": {
+    "posts_total": 4187,
+    "posts_active": 431,
+    "posts_due": 60,
+    "snapshots_total": 51337,
+    "snapshots_per_post_mean": 12.261046095056127
+  },
+  "discovered": 3,
+  "snapshotted": 60,
+  "errors": [],
+  "due_count": 60,
+  "quota": {
+    "units_spent": 66,
+    "calls": 66,
+    "budget": 400,
+    "by_endpoint": {
+      "playlistItems": 63,
+      "videos": 3
+    }
+  },
+  "files": [
+    "/home/runner/work/content-death-clock/content-death-clock/data/bronze/platform=youtube/dt=2026-12-07/posts-2026-12-07T02.jsonl",
+    "/home/runner/work/content-death-clock/content-death-clock/data/bronze/platform=youtube/dt=2026-12-07/snapshots-2026-12-07T02.jsonl"
+  ],
+  "finished_at": "2026-12-07T02:48:46+00:00"
+}
