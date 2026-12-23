@@ -1,0 +1,31 @@
+{
+  "cycle_id": "2026-12-23T03",
+  "started_at": "2026-12-23T03:22:00+00:00",
+  "dry_run": false,
+  "panel_before": {
+    "posts_total": 4552,
+    "posts_active": 314,
+    "posts_due": 55,
+    "snapshots_total": 55664,
+    "snapshots_per_post_mean": 12.22847100175747
+  },
+  "discovered": 0,
+  "snapshotted": 52,
+  "errors": [
+    "discovery:@goldenchopstickkitchen:404 Client Error: Not Found for url: https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails%2Csnippet&playlistId=UU0UKhmyDVTHzQcccSgDZq9A&maxResults=50&key=REDACTED"
+  ],
+  "due_count": 55,
+  "quota": {
+    "units_spent": 65,
+    "calls": 65,
+    "budget": 400,
+    "by_endpoint": {
+      "playlistItems": 63,
+      "videos": 2
+    }
+  },
+  "files": [
+    "/home/runner/work/content-death-clock/content-death-clock/data/bronze/platform=youtube/dt=2026-12-23/snapshots-2026-12-23T03.jsonl"
+  ],
+  "finished_at": "2026-12-23T03:22:21+00:00"
+}
